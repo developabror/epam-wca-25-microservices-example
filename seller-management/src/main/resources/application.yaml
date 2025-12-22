@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: seller-management
+eureka:
+  client:
+    serviceUrl:
+      defaultZone: http://localhost:8761/eureka/
+    register-with-eureka: true
+    fetch-registry: false
+server:
+  port: 8088
